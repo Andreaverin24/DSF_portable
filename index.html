@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DSF Lite</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/web3@latest/dist/web3.min.js"></script>
+  <script src="https://peterolson.github.io/BigInteger.js/BigInteger.min.js"></script>
+  <script src="js/html5-qrcode.min.js"></script>
+  <script type="module" src="js/index.js"></script>
+</head>
+<body>
+  <section class="section-hero">
+    <div class="container section-hero__container">
+      <h1 class="section-hero__heading">
+        <img src="./logo.svg" alt="DSF" width="400" height="100" style="padding-left: 20px">
+      </h1>
+      <button class="button section-hero__button section-hero__button_connect" id="section-hero__button_connect">
+        CONNECT WALLET
+      </button>
+      
+      <ul class="section-hero__list">
+        <li class="section-hero__item">
+          <div class="section-hero__item-content">
+              <label for="deposit_token_id" style="padding-left: 10px">Token : </label>
+                <select id="deposit_token_id" style="width: 100px" class="input section-hero__item-input">
+                  <option value="" disabled selected>Select</option>
+                  <option value="0">DAI</option>
+                  <option value="1">USDC</option>
+                  <option value="2">USDT</option>
+                </select>
+                <label for="input_token_amount" style="padding-left: 20px">Amount : </label>
+                <input type="number" value="0" style="width: 100px" id="input_token_amount" class="input section-hero__item-input" placeholder="Amount">
+
+            <button class="button section-hero__button section-hero__item-button_send-Deposit" id="section-hero__item-button_send-Deposit">
+              DEPOSITE
+            </button>
+            <div class="section-hero__out-data">
+              <p id="section-hero__out-send"></p>
+            </div>
+          </div>        
+        </li>
+        <li class="section-hero__item">
+          <div class="section-hero__item-content">
+            <label for="withdraw_token_id" style="padding-left: 10px">Token : </label>
+            <select id="withdraw_token_id" style="width: 100px" class="input section-hero__item-input">
+              <option value="" disabled selected>Select</option>
+              <option value="0">DAI</option>
+              <option value="1">USDC</option>
+              <option value="2">USDT</option>
+            </select>
+            <label for="output_DSFLP-for-send" style="padding-left: 20px">DSFLP : </label>
+
+            <input type="text" value="0" size="24" style="width: 100px" id="output_DSFLP-for-send" class="input section-hero__item-input output_DSFLP-for-send" placeholder="DSFLP">
+
+            <button class="button section-hero__button section-hero__item-button_send-Withdraw" id="section-hero__item-button_send-Withdraw">
+              WITHDRAW
+            </button>
+            <div class="section-hero__out-data">
+              <p id="section-hero__out-send"></p>
+            </div>
+            
+          </div>        
+        </li>
+        <li class="section-hero__item">
+          <div class="section-hero__item-content">
+            <div id="balanceOutput">Подключите кошелек Metamask, что бы увидеть его баланс</div>
+        
+            <div class="balance-columns">
+              <div class="balance-column">
+                <div id="usdcBalance"></div>
+                <div id="usdtBalance"></div>
+              </div>
+              <div class="balance-column">
+                <div id="daiBalance"></div>
+                <div id="lpBalance"></div>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <p>
+        Полный функционал доступен на сайте <a href="https://app.dsf.finance" target="_blank">app.dsf.finance</a> 
+        или напрямую в смарт-контракте на <a href="https://etherscan.io/address/0x22586ea4fdaa9ef012581109b336f0124530ae69#writeContract" target="_blank">Etherscan</a>.
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>
